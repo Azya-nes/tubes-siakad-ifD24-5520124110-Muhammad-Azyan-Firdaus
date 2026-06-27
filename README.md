@@ -25,4 +25,16 @@ Aplikasi ini dirancang untuk membantu admin dan mahasiswa dalam mengelola proses
 
 ## Lisensi
 
-Proyek ini dibuat untuk kebutuhan pembelajaran dan pengembangan sistem informasi akademik sederhana.
+## Admin
+
+- Email: admin@siakad.ac.id
+- Password: admin123
+- Role: admin
+
+## Mahasiswa
+
+- 5520124110@student.ac.id / mahasiswa123 — Muhammad Azyan Firdaus
+- 5520124111@student.ac.id / mahasiswa123 — Siti Rahmawati
+- 5520124112@student.ac.id / mahasiswa123 — Ravi Pratama
+- 5520124113@student.ac.id / mahasiswa123 — Dwi Putri Lestari
+- 5520124114@student.ac.id / mahasiswa123 — Eko Suryanto

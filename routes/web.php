@@ -39,7 +39,7 @@ Route::prefix('admin')->middleware(['auth', 'admin'])->group(function () {
     Route::resource('mahasiswa', MahasiswaController::class, ['names' => 'admin.mahasiswa']);
     Route::resource('matakuliah', MataKuliahController::class, ['names' => 'admin.matakuliah']);
     Route::resource('jadwal', JadwalController::class, ['names' => 'admin.jadwal']);
-    Route::resource('krs', AdminKrsController::class, ['names' => 'admin.krs']);
+    Route::resource('krs', AdminKrsController::class, ['names' => 'admin.krs', 'parameters' => ['krs' => 'krs']]);
 });
 
 // Mahasiswa Routes

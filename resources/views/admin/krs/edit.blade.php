@@ -12,7 +12,7 @@
         <div class="mb-4 text-red-600">{{ $errors->first() }}</div>
     @endif
 
-    <form action="{{ route('admin.krs.update', $krs) }}" method="POST">
+    <form action="{{ route('admin.krs.update', ['krs' => $krs->id]) }}" method="POST">
         @csrf @method('PUT')
         <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
             <div>
