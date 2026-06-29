@@ -1,4 +1,5 @@
 # SIAKAD
+https://tugasweb.free.nf/login
 
 SIAKAD adalah aplikasi sistem informasi akademik sederhana berbasis Laravel yang digunakan untuk mengelola data akademik seperti dosen, mahasiswa, mata kuliah, jadwal, dan KRS.
 
